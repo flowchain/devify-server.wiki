@@ -1,0 +1,1 @@
+[![codecov.io](https://codecov.io/github/DevifyPlatform/devify-server/coverage.svg?branch=master)](https://codecov.io/github/DevifyPlatform/devify-server?branch=master)
