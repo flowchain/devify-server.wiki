@@ -1,5 +1,7 @@
 
-## web.conf
+## Use default web.config
+
+The default *web.config* file generate by Kudu.
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
