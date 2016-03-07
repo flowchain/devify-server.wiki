@@ -1,3 +1,8 @@
+## Quickstart
+
+1. Click [Deploy Devify to Azure](https://deploy.azure.com/?repository=https://github.com/DevifyPlatform/devify-server#/form/setup) quick start page.
+
+2. Enable *Web Socket*
 
 ## Use default web.config
 
