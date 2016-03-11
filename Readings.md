@@ -1,0 +1,1 @@
+* Microsoft Is Testing Azure IoT Platform From The Stratosphere, http://www.forbes.com/sites/janakirammsv/2016/03/09/microsoft-is-testing-azure-iot-platform-from-the-stratosphere/#7569b6771a5c
